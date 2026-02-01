@@ -1,0 +1,10 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Apple Body -->
+  <circle cx="100" cy="110" r="70" fill="#F43F5E" />
+  <!-- Leaf -->
+  <path d="M 100 40 Q 140 40 130 80 Q 90 80 100 40" fill="#4ADE80" />
+  <!-- Stem -->
+  <path d="M 100 50 L 100 70" stroke="#78350F" stroke-width="6" stroke-linecap="round" />
+  <!-- Shine -->
+  <circle cx="130" cy="90" r="15" fill="white" opacity="0.4" />
+</svg>

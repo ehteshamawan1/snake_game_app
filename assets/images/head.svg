@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Head Shape -->
+  <rect x="10" y="10" width="180" height="180" rx="60" fill="#4ADE80" />
+  <!-- Eyes -->
+  <circle cx="60" cy="70" r="20" fill="#1E293B" />
+  <circle cx="140" cy="70" r="20" fill="#1E293B" />
+  <!-- Eye Sparkle -->
+  <circle cx="70" cy="65" r="8" fill="white" />
+  <circle cx="150" cy="65" r="8" fill="white" />
+  <!-- Blushes -->
+  <circle cx="40" cy="110" r="15" fill="#F472B6" opacity="0.6" />
+  <circle cx="160" cy="110" r="15" fill="#F472B6" opacity="0.6" />
+  <!-- Mouth -->
+  <path d="M 70 130 Q 100 150 130 130" stroke="#1E293B" stroke-width="8" fill="none" stroke-linecap="round" />
+  <!-- Tongue -->
+  <path d="M 100 150 Q 105 170 100 180" stroke="#F43F5E" stroke-width="6" fill="none" stroke-linecap="round" />
+</svg>
